@@ -15,3 +15,6 @@ This is a pre-reader semantic comparison. It records design hypotheses, not part
 
 All directions preserve one visible `7K9M-4R2P` credential, Choice inside Claim, one selected destination, and subordinate provider completion. No direction is canonical or approved.
 
+## Intended convergence — not yet a visual merge
+
+The current working hypothesis treats D06 as the semantic foundation and may later borrow D03 journey and memory, D04 human narrative, D05 distance readability, and D08 executive restraint. This is an intended convergence path, not participant evidence, a merged direction, or a production decision. No further hybrid exploration is required during Sprint Zero.1.

@@ -48,7 +48,7 @@ Authorization and Recipient Choice are important, but they are not additional fi
 - **People:** simple, dignified figures without demographic caricature.
 - **Institution:** a neutral governed-service frame, counter, seal, or structural gateway—not a specific bank façade.
 - **Instruction:** a subtle line, document, or path behind the Pay Code.
-- **Pay Code:** a distinct, legible alphanumeric credential framed by two parallel-line marks: `|| 7K9M-4R2P ||`. In visual studies, the sample is illustrative and non-functional. QR may accompany it only as a smaller optional encoding.
+- **Pay Code:** a distinct, legible alphanumeric display framed by two parallel-line marks: `|| 7K9M-4R2P ||`. The illustrative raw value is `7K9M4R2P`; the declared hyphen is display formatting only. Parallel framing is mandatory. Any surrounding card, ticket, screen, or device is an optional renderer-specific container. QR may accompany the signature only as a smaller optional encoding.
 - **Choice:** a small set of clearly supported destinations discovered within Claim, never a separate first-level step or an infinite network.
 - **Conditions:** a restrained checkpoint, verified mark, or ordered gate.
 - **Completion:** a calm confirmation at the recipient; avoid exploding coins, celebratory cash, or speculative wealth imagery.

@@ -41,11 +41,11 @@ It does not define SVG paths, drawing style, stroke weight, color, dimensions, o
 
 **Semantic meaning:** A portable credential representing an authorized instruction.
 
-**Intended usage:** The persistent object connecting Generate, Share, and Claim. Its canonical visual identity is the human-readable uppercase alphanumeric credential framed by two parallel-line marks on each side, for example `|| 7K9M-4R2P ||`. A sample value in artwork must be identified as illustrative and non-functional.
+**Intended usage:** The persistent object connecting Generate, Share, and Claim. Model the raw uppercase alphanumeric `credential_value` separately from its human-readable `display_value` and declared `display_separator`. Its canonical visual signature is the display value framed by two parallel-line marks on each side, for example `|| 7K9M-4R2P ||`, where the underlying illustrative value is `7K9M4R2P` and the hyphen is display formatting. A sample value in artwork must be identified as illustrative and non-functional.
 
 **Relationships:** A Pay Code originates from an Instruction, travels through Communication, and is presented by a Person during Claim.
 
-**Prohibited interpretations:** Money, cash, coin, deposit, stored value, account, wallet balance, gift certificate, guaranteed payment, QR-only object, or credential that requires scanning.
+**Prohibited interpretations:** Money, cash, coin, deposit, stored value, account, wallet balance, gift certificate, guaranteed payment, QR-only object, credential that requires scanning, display separator treated as part of the raw value, or surrounding container treated as the canonical signature.
 
 ### ICN-004 — Instruction
 

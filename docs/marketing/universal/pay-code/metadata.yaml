@@ -59,6 +59,7 @@ sources:
   design_decision_register: "docs/marketing/DESIGN_DECISION_REGISTER.md"
   first_reader_study_manifest: "docs/marketing/reader-studies/RV-001/MANIFEST.md"
   visual_sprint_zero: "docs/marketing/prototypes/visual-sprint-zero/README.md"
+  visual_sprint_zero_1: "docs/marketing/prototypes/visual-sprint-zero.1/README.md"
   prototype_brief: "docs/marketing/prototypes/milestone-5/VIS-001-PROTOTYPE-BRIEF.md"
   prototype_comparison: "docs/marketing/prototypes/milestone-5/PROTOTYPE-COMPARISON.md"
   reader_testing_protocol: "docs/marketing/prototypes/milestone-5/READER-TESTING-PROTOCOL.md"
@@ -180,6 +181,17 @@ prototype_status:
     directions_persisted: 6
     production_identity_selected: false
     rv_001_affected: false
+  visual_sprint_zero_1:
+    status: "nonproduction_object_refinement_complete"
+    object_id: "VS01-OBJ-002"
+    credential_value: "7K9M4R2P"
+    display_value: "7K9M-4R2P"
+    display_separator: "-"
+    parallel_framing_mandatory: true
+    presentation_container_mandatory: false
+    visual_directions_redrawn: false
+    rv_001_affected: false
+    production_identity_selected: false
   original_asset_root: "assets/marketing/prototypes/milestone-5/vis-001"
   corrected_asset_root: "assets/marketing/prototypes/milestone-5.1/vis-001"
 institution_specific_branding: false

@@ -24,6 +24,35 @@ Each formal validation should record:
 
 An informal editorial check may precede formal testing, but it does not replace recorded evidence at approval or freeze gates.
 
+## Validation evidence classes
+
+### Automated validation
+
+Automated checks may establish deterministic properties such as:
+
+- parseable SVG or metadata syntax;
+- required accessible title and description;
+- declared credential and display values;
+- separator and parallel-framing markers;
+- allowed color values;
+- asset relationships and counts; and
+- historical-file integrity.
+
+### Manual visual inspection
+
+Human review evaluates properties that syntax cannot prove, including:
+
+- QR visual subordination;
+- one persistent credential as perceived by a viewer;
+- Claim prominence;
+- human readability;
+- hierarchy, spacing, and balance; and
+- whether a container is mistaken for the signature.
+
+### Reader evidence
+
+Only real participant observation establishes unfamiliar-reader comprehension, interpretation, and memory. Automated checks and manual inspection must not be reported as reader validation.
+
 ## VAL-001 — Fifteen-Second Test
 
 ### Purpose

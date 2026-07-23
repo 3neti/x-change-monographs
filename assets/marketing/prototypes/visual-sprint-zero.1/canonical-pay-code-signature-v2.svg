@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240" role="img" aria-labelledby="title desc" data-prototype="VS01-OBJ-002">
+  <title id="title">Canonical container-independent Pay Code signature version two</title>
+  <desc id="desc">The illustrative raw credential value 7K9M4R2P is displayed as 7K9M-4R2P for readability and framed by two parallel line marks on each side. The signature has no enclosing card or QR.</desc>
+  <rect width="720" height="240" fill="#fff"/>
+  <text x="36" y="40" font-family="Arial, sans-serif" font-size="13" letter-spacing="1.6" fill="#555">NON-PRODUCTION · VS01-OBJ-002 · SIGNATURE STUDY</text>
+  <g data-object="pay-code-signature" data-credential-value="7K9M4R2P" data-display-value="7K9M-4R2P" data-display-separator="-" transform="translate(55 76)">
+    <g data-role="parallel-frame" stroke="#111" stroke-width="6">
+      <path d="M35 16v72M54 16v72M556 16v72M575 16v72"/>
+    </g>
+    <text x="305" y="66" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="2" fill="#111">7K9M-4R2P</text>
+  </g>
+  <text x="360" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555">raw: 7K9M4R2P · display separator: hyphen · no canonical container</text>
+</svg>

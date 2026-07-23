@@ -8,6 +8,8 @@
 - **Illustrative value:** `7K9M-4R2P`
 - **Asset:** `assets/marketing/prototypes/visual-sprint-zero/canonical-pay-code-object.svg`
 
+This is the preserved version-one study. The current object refinement is [Canonical Pay Code Signature v2](../visual-sprint-zero.1/CANONICAL-PAY-CODE-SIGNATURE-V2.md). Version two separates the raw value, display formatting, mandatory signature, and optional container without modifying this historical asset.
+
 ## Required appearance
 
 The object contains a visible uppercase alphanumeric value framed by two parallel-line marks on each side:
@@ -17,6 +19,8 @@ The object contains a visible uppercase alphanumeric value framed by two paralle
 ```
 
 The parallel marks belong to the credential identity. They are not pause symbols, money rails, or decorative brackets. The illustrative value is not an active credential.
+
+The hyphen shown in this version is display formatting rather than part of the underlying illustrative credential `7K9M4R2P`.
 
 ## Persistence
 
@@ -33,4 +37,3 @@ Accessible descriptions identify the object as an illustrative, human-readable P
 ## Promotion boundary
 
 This object study governs Visual Sprint Zero prototypes only. Promotion into a production asset library requires validation, a governed asset record, and an explicit decision.
-

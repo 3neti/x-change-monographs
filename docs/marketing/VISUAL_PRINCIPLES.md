@@ -78,7 +78,9 @@ One Pay Code must never appear to split into multiple payouts, create duplicated
 
 The Pay Code is a portable credential for an authorized instruction.
 
-Its canonical visual identity is human-readable and portable: an uppercase alphanumeric code framed by two parallel-line marks, such as `|| 7K9M-4R2P ||`. The same legible code remains recognizable through Generate, Share, and Claim.
+Its canonical visual identity is human-readable and portable: an uppercase alphanumeric display framed by two parallel-line marks, such as `|| 7K9M-4R2P ||`. The underlying illustrative credential is `7K9M4R2P`; the hyphen is declared display formatting. The same legible signature remains recognizable through Generate, Share, and Claim.
+
+The signature is independent of its presentation container. Cards, tickets, screens, documents, banners, and mobile UI may contain it, but their rectangles and device frames are not part of the Pay Code identity.
 
 QR is an optional machine-readable encoding or sharing form. It may appear as a smaller companion or one channel among SMS, chat, email, print, and voice. It must not replace, exceed, or become the identity of the alphanumeric credential.
 

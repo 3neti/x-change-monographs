@@ -1,0 +1,33 @@
+sprint: "visual_sprint_zero_1"
+status: "nonproduction_object_refinement"
+canonical_icon: "ICN-003"
+object:
+  id: "VS01-OBJ-002"
+  version: "2"
+  asset: "assets/marketing/prototypes/visual-sprint-zero.1/canonical-pay-code-signature-v2.svg"
+  credential_value: "7K9M4R2P"
+  display_value: "7K9M-4R2P"
+  display_separator: "-"
+  illustrative: true
+  functional: false
+signature:
+  framing: "two_parallel_line_marks_each_side"
+  mandatory: true
+presentation_container:
+  mandatory: false
+  canonical: false
+  examples: ["card", "ticket", "screen", "document", "banner", "mobile_ui"]
+qr:
+  optional: true
+  secondary: true
+  role: "encoding_or_transport_representation"
+  canonical_identity: false
+  persistent_moving_object: false
+history:
+  predecessor_id: "VS0-OBJ-001"
+  predecessor_asset: "assets/marketing/prototypes/visual-sprint-zero/canonical-pay-code-object.svg"
+  predecessor_modified: false
+boundaries:
+  visual_directions_redrawn: false
+  rv_001_affected: false
+  production_identity_selected: false

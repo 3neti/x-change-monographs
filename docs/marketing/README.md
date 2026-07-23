@@ -38,6 +38,7 @@ The prepared first study is [RV-001 — General Unfamiliar Readers](reader-studi
 - [Publication Roadmap](PUBLICATION_ROADMAP.md)
 - [Visual Prototypes](prototypes/README.md)
 - [Visual Sprint Zero](prototypes/visual-sprint-zero/README.md)
+- [Visual Sprint Zero.1](prototypes/visual-sprint-zero.1/README.md)
 
 ## Universal Pay Code series
 
