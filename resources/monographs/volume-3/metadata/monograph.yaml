@@ -1,0 +1,16 @@
+series: "The x-change Monographs"
+volume: 3
+title: "Unified Digital Disbursement Framework"
+subtitle: "A National Infrastructure for Transparent Government Payments"
+short_title: "UDDF"
+status: "source-imported"
+author:
+  name: "Lester B. Hurtado"
+  affiliation: "3neti R&D OPC"
+source:
+  original_repository: "/Users/rli/Documents/uddf-docs"
+  mkdocs_config: "resources/monographs/volume-3/source/uddf-docs/mkdocs.yml"
+  manuscript_index: "resources/monographs/volume-3/source/manuscript.md"
+editorial:
+  movement_plan: "resources/monographs/volume-3/editorial/movement-plan.md"
+notes: "Initial scaffold imports the UDDF MkDocs source as preserved author/source material. Editorial composition and publication design will happen separately."
