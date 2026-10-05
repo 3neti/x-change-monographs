@@ -16,4 +16,5 @@ editorial:
   movement_01: "resources/monographs/volume-3/editorial/movement-01-the-broken-flow-of-public-money.md"
   movement_02: "resources/monographs/volume-3/editorial/movement-02-the-pay-code-as-fiscal-instrument.md"
   movement_03: "resources/monographs/volume-3/editorial/movement-03-the-unified-framework.md"
+  movement_04: "resources/monographs/volume-3/editorial/movement-04-governance-in-real-time.md"
 notes: "Initial scaffold imports the UDDF MkDocs source as preserved author/source material. Editorial composition and publication design will happen separately."
