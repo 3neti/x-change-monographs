@@ -11,10 +11,12 @@ source:
   original_repository: "/Users/rli/Documents/uddf-docs"
   mkdocs_config: "resources/monographs/volume-3/source/uddf-docs/mkdocs.yml"
   manuscript_index: "resources/monographs/volume-3/source/manuscript.md"
+  pay_code_use_cases: "resources/monographs/volume-3/source/pay-code-use-cases/"
 editorial:
   movement_plan: "resources/monographs/volume-3/editorial/movement-plan.md"
   movement_01: "resources/monographs/volume-3/editorial/movement-01-the-broken-flow-of-public-money.md"
   movement_02: "resources/monographs/volume-3/editorial/movement-02-the-pay-code-as-fiscal-instrument.md"
   movement_03: "resources/monographs/volume-3/editorial/movement-03-the-unified-framework.md"
   movement_04: "resources/monographs/volume-3/editorial/movement-04-governance-in-real-time.md"
+  movement_05: "resources/monographs/volume-3/editorial/movement-05-proof-through-use-cases.md"
 notes: "Initial scaffold imports the UDDF MkDocs source as preserved author/source material. Editorial composition and publication design will happen separately."
