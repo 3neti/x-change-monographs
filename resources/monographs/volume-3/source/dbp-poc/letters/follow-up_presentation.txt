@@ -1,0 +1,38 @@
+25 Feb 2026
+
+Dexter I. Tan
+Head
+Digital Technology and Innovation Department
+DBP
+
+Dear Mr. Tan,
+
+Good day.
+
+I hope this message finds you well.
+
+Following our recent presentation with Director Armando O. Raquel-Santos, we were encouraged to reach out to you regarding a more focused discussion with the Digital Technology and Innovation group, together with representatives from Cash Management and Operations.
+
+During our session with Director Racquel-Santos, we demonstrated a bank-issued digital settlement instrument—referred to as a “Pay Code”—which functions as a pre-funded, single-use digital claim on funds. The Director expressed particular interest in how redemption can trigger settlement to regulated endpoints (e.g., bank accounts and GCash-linked accounts) without requiring prior knowledge of the recipient’s destination bank at the time of issuance.
+
+As an offshoot of that discussion, we believe it would be valuable to conduct a structured session with your team to explore the operational, settlement, reconciliation, and governance dimensions of the model.
+
+Specifically, the proposed discussion would cover:
+
+• Issuance-to-redemption flow within existing clearing rails (InstaPay / PesoNet)  
+• Reconciliation logic and audit trail structure  
+• Controls for single-use enforcement and expiry  
+• AML and compliance traceability  
+• Operational considerations for pilot configuration  
+• Potential LGU and institutional use cases  
+
+We fully recognize that any evaluation must be grounded in operational feasibility and risk discipline. The objective of the session would not be to propose immediate deployment, but rather to determine whether the instrument layer may complement DBP’s existing payment infrastructure under a controlled pilot framework.
+
+Should it be agreeable to you, we would be grateful for the opportunity to present and engage in a technical and operational dialogue at your convenience.
+
+Thank you very much, and we look forward to your guidance on next steps.
+
+Respectfully,
+
+Guido Alfredo A. Degado
+President
