@@ -23,9 +23,9 @@ Source emphasis:
 - `alignment.md`
 - selected material from `overview.md`
 
-### Movement II - The Voucher as Fiscal Instrument
+### Movement II - The Pay Code as Fiscal Instrument
 
-Explain the voucher not as a coupon, but as a programmable fiscal authorization with identity, rules, expiry, ledger state, and auditability.
+Explain the Pay Code not as a coupon, but as a programmable fiscal authorization with identity, rules, expiry, ledger state, and auditability.
 
 Source emphasis:
 
