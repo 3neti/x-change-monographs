@@ -13,3 +13,5 @@ source:
 editorial:
   movement_plan: "resources/monographs/volume-5/editorial/movement-plan.md"
   review_manuscript: "resources/monographs/volume-5/editorial/review-manuscript.md"
+publication_assets:
+  hero: "resources/monographs/volume-5/plates/pay-code-economy-hero.jpg"
