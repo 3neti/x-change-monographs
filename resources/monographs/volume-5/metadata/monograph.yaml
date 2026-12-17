@@ -1,0 +1,15 @@
+series: "The x-change Monographs"
+volume: 5
+title: "The Pay Code Economy"
+subtitle: "Building the Mobile Transaction Layer for EMI Licensees"
+secondary_subtitle: "How programmable payment instructions create financial and engagement gravity"
+status: "editorial-composition"
+author:
+  name: "Lester B. Hurtado"
+  affiliation: "Founder, x-change OS"
+source:
+  manuscript: "resources/monographs/volume-5/source/manuscript.md"
+  imported_revenue_schemes: "resources/monographs/volume-5/source/x-commerce-revenue-schemes.md"
+editorial:
+  movement_plan: "resources/monographs/volume-5/editorial/movement-plan.md"
+  review_manuscript: "resources/monographs/volume-5/editorial/review-manuscript.md"
